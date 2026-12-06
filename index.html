@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Основы CSS</title>
+    <link rel="stylesheet" href="stylesheets/style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <a href="#hero" class="logo">
+        <span class="logo_mark"></span>
+        <span class="logo_text">css.lab</span>
+      </a>
+
+      <nav class="menu">
+        <a href="#timing" class="menu_link">тайминги</a>
+        <a href="#marquee" class="menu_link">бегущие строки</a>
+        <a href="#sprites" class="menu_link">спрайты</a>
+        <a href="#hover" class="menu_link">плитки</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="hero">
+        <p class="hero_text">учебный проект / 2 модуль</p>
+
+        <h1 class="hero_title">
+          <span class="hero_letter">а</span>
+          <span class="hero_letter">н</span>
+          <span class="hero_letter">и</span>
+          <span class="hero_letter">м</span>
+          <span class="hero_letter">а</span>
+          <span class="hero_letter">ц</span>
+          <span class="hero_letter">и</span>
+          <span class="hero_letter">я</span>
+        </h1>
+
+        <p class="hero_lead">
+          Во 2-ом модуле студенты изучают основы резиновой и&nbsp;адаптивной
+          вёрстки, а&nbsp;также css-анимации: переходы, ключевые кадры,
+          трансформации, покадровые спрайты. Без использования JavaScript
+        </p>
+      </section>
+
+      <section id="timing">
+        <h2 class="section_title">Тайминг-функции</h2>
+        <p class="section_lead">
+          Несколько шариков начинают и заканчивают движение в одно и то же время
+          и проходят одинаковое состояние, но у них отличается timing-function
+        </p>
+
+        <div class="timing">
+          <div class="timing-row linear">
+            <p class="timing-label">linear</p>
+            <span class="timing-track">
+              <span class="timing-ball"></span>
+            </span>
+          </div>
+
+          <div class="timing-row ease">
+            <p class="timing-label">ease</p>
+            <span class="timing-track">
+              <span class="timing-ball"></span>
+            </span>
+          </div>
+
+          <div class="timing-row ease-in">
+            <p class="timing-label">ease-in</p>
+            <span class="timing-track">
+              <span class="timing-ball"></span>
+            </span>
+          </div>
+
+          <div class="timing-row ease-out">
+            <p class="timing-label">ease-out</p>
+            <span class="timing-track">
+              <span class="timing-ball"></span>
+            </span>
+          </div>
+
+          <div class="timing-row ease-in-out">
+            <p class="timing-label">ease-in-out</p>
+            <span class="timing-track">
+              <span class="timing-ball"></span>
+            </span>
+          </div>
+        </div>
+      </section>
+
+      <section class="marquee" id="marquee">
+        <h2 class="section_title">Бегущие строки</h2>
+        <p class="section_lead">
+          Для эффекта бесшовной анимации текст дублируется дважды. По наведению
+          куросора можно запускать или останавливать анимацию.
+        </p>
+      </section>
+
+      <div class="marquee">
+        <p class="marquee_row">
+          дизайн дизайн дизайн дизайн дизайн дизайн дизайн дизайн дизайн дизайн
+          дизайн дизайн дизайн дизайн дизайн дизайн
+        </p>
+
+        <p class="marquee_row">
+          программирование программирование программирование программирование
+          программирование программирование программирование
+        </p>
+
+        <p class="marquee_row">
+          <span>дизайн</span><span>дизайн</span><span>дизайн</span
+          ><span>дизайн</span><span>дизайн</span><span>дизайн</span
+          ><span>дизайн</span><span>дизайн</span><span>дизайн</span
+          ><span>дизайн</span><span>дизайн</span><span>дизайн</span
+          ><span>дизайн</span><span>дизайн</span><span>дизайн</span
+          ><span>дизайн</span>
+        </p>
+      </div>
+
+      <section>
+        <div class="tiles">
+          <span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span
+          ><span class="tile"></span><span class="tile"></span>
+        </div>
+      </section>
+
+      <section id="sprites">
+        <h2 class="section_title">Покадровые анимации</h2>
+        <p class="section_lead">
+          Покадровые (спрайтовые) анимации - метод анимации, где используется
+          заранее подготовленное изображение с раскадровкой. При помощи CSS мы
+          "двигаем" кадр и получаем движение.
+        </p>
+
+        <div class="sprites">
+          <div class="sprite_card">
+            <div class="sprite_media">
+              <div class="blast"></div>
+            </div>
+            <h3 class="sprite_title">Взрыв</h3>
+            <p class="sprite_text">
+              32 кадра в сетке 8x4. Запускается по наведению курсора
+            </p>
+          </div>
+
+          <div class="sprite_card">
+            <div class="sprite_media">
+              <div class="crystal"></div>
+            </div>
+            <h3 class="sprite_title">Кристалл</h3>
+            <p class="sprite_text">
+              12 кадров по вертикали. Эффект "покачивания" туда-обратно
+            </p>
+          </div>
+
+          <div class="sprite_card">
+            <div class="sprite_media">
+              <div class="emoji">
+                <span class="emoji_eyes"></span>
+                <span class="emoji_mouth"></span>
+              </div>
+              <div class="emoji">
+                <span class="emoji_eyes"></span>
+                <span class="emoji_mouth"></span>
+              </div>
+              <div class="emoji">
+                <span class="emoji_eyes"></span>
+                <span class="emoji_mouth"></span>
+              </div>
+            </div>
+            <h3 class="sprite_title">Смайлики</h3>
+            <p class="sprite_text">
+              Три слоя в одном смайлике накладываются друг на друга
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <div class="mario"></div>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,213 @@
+.hero_letter {
+  animation: letters-wave 3s infinite;
+}
+.hero_letter:nth-of-type(2) {
+  animation-delay: 0.1s;
+}
+.hero_letter:nth-of-type(3) {
+  animation-delay: 0.2s;
+}
+.hero_letter:nth-of-type(4) {
+  animation-delay: 0.3s;
+}
+.hero_letter:nth-of-type(5) {
+  animation-delay: 0.4s;
+}
+.hero_letter:nth-of-type(6) {
+  animation-delay: 0.5s;
+}
+.hero_letter:nth-of-type(7) {
+  animation-delay: 0.6s;
+}
+.hero_letter:nth-of-type(8) {
+  animation-delay: 0.7s;
+}
+@keyframes letters-wave {
+  0% {
+    color: #161616;
+    transform: translateY(0);
+  }
+  20% {
+    color: navy;
+    transform: translateY(-20px);
+  }
+  40% {
+    color: #161616;
+    transform: translateY(0);
+  }
+}
+/* тайминг-функции шарики */
+.timing-ball {
+  animation: timing-function 3s infinite alternate;
+}
+.linear .timing-ball {
+  animation-timing-function: linear;
+}
+.ease .timing-ball {
+  animation-timing-function: ease;
+}
+.ease-in .timing-ball {
+  animation-timing-function: ease-in;
+}
+.ease-out .timing-ball {
+  animation-timing-function: ease-out;
+}
+.ease-in-out .timing-ball {
+  animation-timing-function: ease-in-out;
+}
+.steps .timing-ball {
+  animation-timing-function: steps(8);
+}
+@keyframes timing-function {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(4000%);
+  }
+}
+
+.marquee_row {
+  animation: marquee 12s linear infinite;
+}
+.marquee_row:hover {
+  animation-play-state: paused;
+}
+.marquee_row:nth-of-type(2) {
+  animation: marquee-reverse 11s linear infinite;
+  animation-play-state: paused;
+}
+.marquee_row:nth-of-type(2):hover {
+  animation-play-state: running;
+}
+@keyframes marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+@keyframes marquee-reverse {
+  0% {
+    transform: translateX(-50%);
+  }
+  100% {
+    transform: translateX(0%);
+  }
+}
+/* анимация бегущих строк */
+.marquee_row span {
+  transition: color 0.5s ease-out;
+}
+.marquee_row span:hover {
+  color: coral;
+}
+
+/* покадровая анимация */
+/* спрайт взрыв */
+/* как посчитать сдвиг: 100% / (кол-во кадров по оси -1)* кол-вокадров по оси  */
+@keyframes blast-x {
+  0% {
+    background-position-x: 0;
+  }
+  100% {
+    background-position-x: 114.286%;
+    /* 8 кадров по горизонтали: 100% делим на 7, затем умножаем на 8 */
+  }
+}
+@keyframes blast-y {
+  0% {
+    background-position-y: 0;
+  }
+  100% {
+    background-position-y: 133.333%;
+    /* 4 кадров по вертикали: 100% делим на 3, затем умножаем на 4 */
+  }
+}
+.blast:hover {
+  animation:
+    blast-x 0.5s infinite steps(8),
+    blast-y 2s infinite steps(4);
+}
+@keyframes crystal {
+  0% {
+    background-position-y: 0;
+  }
+  100% {
+    background-position-y: 109.091%;
+  }
+}
+.crystal {
+  animation: crystal 1s infinite steps(12) alternate;
+}
+@keyframes mouth {
+  0% {
+    background-position-x: 16.6%;
+  }
+  33% {
+    background-position-x: 16.6%;
+  }
+  66% {
+    background-position-x: 33.2%;
+  }
+  100% {
+    background-position-x: 49.8%;
+  }
+}
+.emoji_mouth {
+  animation: mouth 3s infinite steps(1);
+}
+@keyframes eyes {
+  0% {
+    background-position-x: 66.4%;
+  }
+  33% {
+    background-position-x: 66.4%;
+  }
+  66% {
+    background-position-x: 83%;
+  }
+  100% {
+    background-position-x: 99.8%;
+  }
+}
+.emoji_eyes {
+  animation: eyes 3s infinite steps(1);
+}
+.emoji:nth-child(2) .emoji_eyes,
+.emoji:nth-child(2) .emoji_mouth {
+  animation-direction: alternate;
+}
+.emoji:nth-child(3) .emoji_eyes,
+.emoji:nth-child(3) .emoji_mouth {
+  animation-direction: reverse;
+}
+/* марио */
+@keyframes mario-move {
+  0% {
+    margin-left: -68px;
+  }
+  100% {
+    margin-left: 100%;
+  }
+}
+@keyframes mario-walk {
+  0% {
+    background-position-x: 0;
+  }
+  25% {
+    background-position-x: -68px;
+  }
+  50% {
+    background-position-x: -136px;
+  }
+  75% {
+    background-position-x: -204px;
+  }
+}
+.mario {
+  animation:
+    mario-move 6s linear infinite,
+    mario-walk 0.6s infinite steps(1);
+}
